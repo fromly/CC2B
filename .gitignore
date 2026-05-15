@@ -1,0 +1,11 @@
+.env
+.env.*
+*.log
+*.tmp
+.DS_Store
+.workbrain_state/
+vault/sources/originals-private/
+vault/attachments/private/
+exports/private/
+cache/
+

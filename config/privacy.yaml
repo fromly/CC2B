@@ -1,0 +1,22 @@
+classification:
+  public: "Safe to share broadly."
+  internal: "Company-internal and permission-aware."
+  personal_work: "Private to the user unless approved."
+  confidential: "Do not publish or quote without explicit approval."
+  restricted: "Do not ingest unless user and company policy allow it."
+
+default_sensitivity: "personal_work"
+
+never_store:
+  - passwords
+  - api keys
+  - tokens
+  - customer secrets
+  - raw HR cases
+  - raw legal advice
+  - payroll details
+  - medical information
+  - private performance reviews
+
+publishing_rule: "Publish to Atlassian only after user review and approval."
+

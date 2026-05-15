@@ -1,0 +1,44 @@
+daily:
+  enabled: false
+  cadence: "every 24 hours"
+  output: "vault/digests/daily/"
+  routine_file: "routines/daily-context-refresh.md"
+
+weekly:
+  enabled: false
+  output: "vault/digests/weekly/"
+  routine_file: "routines/digest-newspaper.md"
+
+monthly:
+  enabled: false
+  output: "vault/digests/monthly/"
+  routine_file: "routines/digest-newspaper.md"
+
+quarterly:
+  enabled: false
+  output: "vault/digests/quarterly/"
+  routine_file: "routines/digest-newspaper.md"
+
+backscan:
+  enabled: false
+  routine_file: "routines/backscan.md"
+  bands:
+    - id: "0-1m"
+      label: "Last month"
+      detail: "high"
+    - id: "1-3m"
+      label: "1 to 3 months"
+      detail: "medium-high"
+    - id: "3-6m"
+      label: "3 to 6 months"
+      detail: "medium"
+    - id: "6-12m"
+      label: "6 to 12 months"
+      detail: "medium-low"
+    - id: "1-3y"
+      label: "1 to 3 years"
+      detail: "summary"
+    - id: "3y+"
+      label: "3 years plus"
+      detail: "landmarks only"
+

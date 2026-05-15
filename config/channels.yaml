@@ -1,0 +1,50 @@
+# Enable only channels the user explicitly approves.
+# Agent should update vault/_meta/channel-status.md after each scan.
+
+channels:
+  slack:
+    enabled_daily: false
+    enabled_backscan: false
+    lookback_bands: ["0-1m", "1-3m", "3-6m", "6-12m", "1-3y", "3y+"]
+    detail: "high for recent, summary for old"
+  gmail:
+    enabled_daily: false
+    enabled_backscan: false
+    lookback_bands: ["0-1m", "1-3m", "3-6m", "6-12m", "1-3y", "3y+"]
+    detail: "thread summaries, action proposals only"
+  calendar:
+    enabled_daily: false
+    enabled_backscan: false
+    lookback_bands: ["0-1m", "1-3m", "3-6m", "6-12m", "1-3y", "3y+"]
+    detail: "meetings, stakeholders, decisions"
+  drive:
+    enabled_daily: false
+    enabled_backscan: false
+    lookback_bands: ["0-1m", "1-3m", "3-6m", "6-12m", "1-3y", "3y+"]
+    detail: "changed docs and shared context"
+  docs:
+    enabled_daily: false
+    enabled_backscan: false
+    lookback_bands: ["0-1m", "1-3m", "3-6m", "6-12m", "1-3y", "3y+"]
+    detail: "summaries and decisions"
+  sheets:
+    enabled_daily: false
+    enabled_backscan: false
+    lookback_bands: ["0-1m", "1-3m", "3-6m", "6-12m", "1-3y", "3y+"]
+    detail: "business context, not raw metrics dumps"
+  slides:
+    enabled_daily: false
+    enabled_backscan: false
+    lookback_bands: ["0-1m", "1-3m", "3-6m", "6-12m", "1-3y", "3y+"]
+    detail: "narrative and stakeholder context"
+  atlassian:
+    enabled_daily: false
+    enabled_backscan: false
+    lookback_bands: ["0-1m", "1-3m", "3-6m", "6-12m", "1-3y", "3y+"]
+    detail: "Jira and Confluence updates"
+  glean:
+    enabled_daily: false
+    enabled_backscan: false
+    lookback_bands: ["0-1m", "1-3m", "3-6m", "6-12m", "1-3y", "3y+"]
+    detail: "permission-aware company knowledge"
+

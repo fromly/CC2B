@@ -1,0 +1,18 @@
+objectives:
+  active: []
+  waiting_for_user_interview: true
+
+priority_lens:
+  - stakeholder trust
+  - human relationship quality
+  - mutual value
+  - sustainable partnership outcome
+  - strategic leverage
+  - risk reduction
+  - operational drag reduction
+
+default_action_policy:
+  propose_only: true
+  ask_before_external_commitment: true
+  ask_before_publishing: true
+

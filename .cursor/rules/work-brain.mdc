@@ -1,0 +1,28 @@
+---
+description: Work Brain rules for Cursor agents
+alwaysApply: true
+---
+
+# Work Brain Cursor Rules
+
+Use this repo as a local-first Obsidian work brain.
+
+Follow `AGENTS.md` and `CLAUDE.md` behaviorally. Keep shared rules aligned
+across all three instruction surfaces.
+
+Do not store tokens, passwords, private customer data, or raw confidential
+content in notes. Respect connector permissions.
+
+Use the skills under `skills/`:
+
+- `context_eng`
+- `priorities`
+- `journaling`
+- `digest`
+- `teamshare`
+
+When scanning Slack, Gmail, Calendar, Drive, Docs, Sheets, Slides, Atlassian,
+or Glean, only use enabled channels and update `vault/_meta/channel-status.md`.
+
+Publish to Atlassian only after explicit user approval.
+
